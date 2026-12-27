@@ -25,6 +25,16 @@
       caption.append(document.createElement("br"), link);
     }
 
+    // 拡大版へのリンク
+if (!thumb.dataset.full &&
+    thumb.alt === new URLSearchParams(window.location.search).get("work")) {
+  const link = document.createElement("a");
+  link.href = "index.html?work=" + thumb.alt;
+  link.textContent = isEnglish ? "Detail view" : "拡大版";
+  link.className = "full-link";
+  caption.append(document.createElement("br"), link);
+}
+
     // 解答画像と隠された文章
     if (thumb.dataset.answer) {
       let showingAnswer = showAnswer;
@@ -106,7 +116,7 @@
   if (work) {
     const thumb = Array.from(
       document.querySelectorAll("img.zoomable")
-    ).find(img => img.alt === work);
+   ).find(img => img.alt === work || img.dataset.full === work);
 
     if (thumb) {
       thumb.scrollIntoView({ block: "center" });
