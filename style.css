@@ -473,3 +473,40 @@ margin-right: auto;
   }
 }
 
+
+.full-link {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: underline;
+}
+
+.answer-button {
+  margin-top: 10px;
+  padding: 5px 16px;
+  color: inherit;
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.answer-text {
+  display: block;
+  margin-top: 15px;
+  font-size: 16px;
+  white-space: pre-wrap;
+}
+
+.answer-text[hidden] {
+  display: none;
+}
+
+.lightbox-content {
+  max-height: 90vh;
+  overflow: auto;
+}
+
+.lightbox img {
+  max-height: 70vh;
+}
